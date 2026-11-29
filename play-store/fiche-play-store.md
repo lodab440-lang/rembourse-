@@ -18,9 +18,10 @@ COMMENT ÇA MARCHE
 4. Copiez-la ou téléchargez-la en PDF, puis envoyez-la en recommandé, y compris en ligne via La Poste.
 5. Suivez vos dossiers et recevez un rappel dans votre agenda si l'entreprise ne répond pas.
 
-6 SITUATIONS COUVERTES
+7 SITUATIONS COUVERTES
 ✈ Vol retardé, annulé ou surbooké : jusqu'à 600 € par passager (règlement européen 261/2004)
 🚆 Train en retard : 25 à 50 % du prix du billet (règlement européen 2021/782)
+⛴ Bateau ou ferry en retard : 25 à 50 % du prix du billet (règlement européen 1177/2010)
 🔧 Produit en panne : garantie légale de conformité de 2 ans, due par le vendeur
 📦 Colis non livré ou en retard : livraison ou remboursement
 ↩ Rétractation non remboursée : remboursement avec majorations de retard
