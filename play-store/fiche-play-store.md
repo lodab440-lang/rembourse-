@@ -36,7 +36,7 @@ Remboursé ! fournit une information juridique générale sur le droit français
 Productivité (ou Outils)
 
 ## Adresse de la politique de confidentialité
-https://lodab440-lang.github.io/rembourse-/confidentialite.html
+https://remboursebillet.fr/confidentialite.html
 
 ## Images à envoyer (dossier play-store/)
 - Icône : icone-512.png
