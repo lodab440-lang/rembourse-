@@ -482,7 +482,7 @@ const dlc={save:async({filename,data})=>{const blob=new Blob([data],{type:'appli
 let file=null;try{file=new File([blob],filename,{type:'application/pdf'})}catch(e){}
 const touch=matchMedia('(pointer:coarse)').matches;
 if(touch&&file&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:filename});return 'shared'}catch(e){if(e&&e.name==='AbortError')return 'cancel'}}
-const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=filename;a.rel='noopener';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),120000);return 'saved'}};
+const u=await new Promise((ok,ko)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=ko;fr.readAsDataURL(blob)}),a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();return 'saved'}};
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 $('#pdf').addEventListener('click',async()=>{try{const{jsPDF}=window.jspdf,doc=new jsPDF({unit:'mm',format:'a4'});doc.setFont('times','normal');doc.setFontSize(11.5);
 const txt=$('#letter').innerText.replace(/[  ]/g,' ').replace(/[‘’]/g,"'").replace(/→/g,'-').replace(/[„“”]/g,'"'),lines=doc.splitTextToSize(txt,170);let y=22;
