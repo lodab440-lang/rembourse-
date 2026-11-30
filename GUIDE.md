@@ -10,7 +10,7 @@ Ce dossier contient l'application complète, prête à mettre en ligne.
 | `jspdf.umd.min.js` | l'outil qui fabrique le PDF de la lettre |
 | `play-store/` | icône, bannière, captures d'écran et textes de la fiche Play Store |
 
-**Contact affiché :** contact.remboursement@gmail.com (dans `confidentialite.html`).
+**Contact affiché :** contactrembourse@gmail.com (dans `confidentialite.html`).
 
 ---
 
